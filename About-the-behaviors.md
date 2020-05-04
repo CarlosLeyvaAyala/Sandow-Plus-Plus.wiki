@@ -1,11 +1,11 @@
-#Mod mechanics
+# Mod mechanics
 
-##Weight change details
+## Weight change details
 Go to sleep to change your weight.
 If you have any WGP and your fatigue is below 100%, you'll gain weight.
 If you are in a Catabolic State (see details on fatigue) you'll lose weight depending on your fatigue. This means, the more fatigued you are, the more weight you'll lose. You can disable weight losing in the MCM.
 
-##WGP details
+## WGP details
 Every time you level up a pertinent skill you'll get the WGP indicated in the MCM. By default, every time you level up Two-Handed you'll get 0.5% more WGP; Destruction gives 0%. 
 Also, every time you level up a skill you'll get fatigued by a percentage of the WGP gained. This means, the more WGP a skill gives you, the more fatigued you get while leveling it.
 WGP gains via magic skills will fatigue you even more.
@@ -20,7 +20,7 @@ Magic WGP gains are capped at a lower value compared with physical ones because 
 
 All that means mages can grow too, just don't expect them to do it as fast and hard as warriors or hybrid classes.
 
-##Fatigue details
+## Fatigue details
 You get tired just for being awake.
 You get tired by training, too.
 If you exceed 100% fatigue you'll enter a Catabolic State. In this state you start getting tired even faster than before; the more fatigued you are, the more fatigued you get with every passing hour.
@@ -30,7 +30,7 @@ Sleeping less than 10 hours (for example, 3) will surely give you a partial rest
 Entering the Catabolic State is the worst thing that can happen to your gains, since your WGP/weight loss depend on how  fatigued you are, but being in a Catabolic State means you will get tired even faster than before (think about "compound interest" from financial jargon).
 Hopefully you won't be hitting that state too much if you don't train too hard and you keep sleeping well.
 
-###Inactivity
+### Inactivity
 Starting in v2.0 you can lose weight by inactivity if the option to lose weight is checked. The weight loss rate is 2.5% a day after 3 days of not leveling up any skill that contributes to your WGP.
 
 Be warned: those days are counted starting from the last time you trained. So if you haven't trained for 3 days, you will lose 7.5% right off the bat.
